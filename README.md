@@ -2,6 +2,8 @@
 
 <!-- mcp-name: com.ayudaspilot/subvenciones -->
 
+[![PyPI](https://img.shields.io/pypi/v/ayudaspilot-mcp)](https://pypi.org/project/ayudaspilot-mcp/) [![AyudasPilot MCP en Glama](https://glama.ai/mcp/servers/jmcodero/ayudaspilot-mcp/badges/score.svg)](https://glama.ai/mcp/servers/jmcodero/ayudaspilot-mcp)
+
 Servidor [MCP](https://modelcontextprotocol.io) oficial de **[AyudasPilot](https://ayudaspilot.com)**: conecta Claude, ChatGPT, Cursor o cualquier asistente compatible con MCP a las **subvenciones y ayudas públicas de España**. Incluye todas las convocatorias registradas en la Base de Datos Nacional de Subvenciones (BDNS): Estado, las 17 comunidades autónomas y las entidades locales, actualizadas cada 6 horas, más el histórico de concesiones y los organismos que las conceden.
 
 Pregúntale a tu asistente cosas como:
@@ -75,6 +77,10 @@ Para clientes que solo lanzan servidores locales, como la configuración clásic
 En Claude Code: `claude mcp add ayudaspilot -- uvx ayudaspilot-mcp`
 
 El paquete es un puente ligero: expone por stdio las mismas herramientas y reenvía cada petición al servidor remoto, así que siempre tienes la versión al día. Necesita conexión a internet.
+
+## Pruébalo antes de instalarlo
+
+El servidor está en el registro oficial de MCP (`com.ayudaspilot/subvenciones`) y en [Glama](https://glama.ai/mcp/servers/jmcodero/ayudaspilot-mcp), donde puedes ver sus herramientas y su nota de calidad, y probarlo en línea con el [MCP Inspector](https://glama.ai/mcp/inspector) sin instalar nada.
 
 ## Ejecutarlo tú mismo
 
