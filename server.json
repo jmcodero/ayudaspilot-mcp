@@ -1,0 +1,28 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.ayudaspilot/subvenciones",
+  "title": "AyudasPilot: subvenciones y ayudas públicas de España",
+  "description": "Subvenciones y ayudas públicas de España (BDNS y 17 CCAA): convocatorias, plazos y beneficiarios.",
+  "version": "1.0.0",
+  "websiteUrl": "https://ayudaspilot.com/mcp",
+  "repository": {
+    "url": "https://github.com/jmcodero/ayudaspilot-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ayudaspilot.com/api/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "ayudaspilot-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
