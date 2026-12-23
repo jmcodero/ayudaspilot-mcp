@@ -3,7 +3,7 @@
   "name": "com.ayudaspilot/subvenciones",
   "title": "AyudasPilot: subvenciones y ayudas públicas de España",
   "description": "Subvenciones y ayudas públicas de España (BDNS y 17 CCAA): convocatorias, plazos y beneficiarios.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://ayudaspilot.com/mcp",
   "repository": {
     "url": "https://github.com/jmcodero/ayudaspilot-mcp",
